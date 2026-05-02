@@ -1,0 +1,9 @@
+pygame
+python-dotenv
+speechrecognition
+pyaudio
+edge-tts
+requests
+cohere
+groq
+Pillow
